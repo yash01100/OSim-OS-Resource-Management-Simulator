@@ -1,0 +1,419 @@
+2026-11-27 19:35:25,651 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:25,651 | INFO    | session started (auto)
+2026-11-27 19:35:25,652 | INFO    | CPU scheduling run: FCFS avg_wait=11.0
+2026-11-27 19:35:25,653 | INFO    | trace written: outputs/traces/cpu_fcfs.txt
+2026-11-27 19:35:25,653 | INFO    | CPU scheduling run: SJF avg_wait=7.8
+2026-11-27 19:35:25,654 | INFO    | trace written: outputs/traces/cpu_sjf.txt
+2026-11-27 19:35:25,654 | INFO    | CPU scheduling run: SRTF avg_wait=6.4
+2026-11-27 19:35:25,654 | INFO    | trace written: outputs/traces/cpu_srtf.txt
+2026-11-27 19:35:25,654 | INFO    | CPU scheduling run: RR avg_wait=14.2
+2026-11-27 19:35:25,655 | INFO    | trace written: outputs/traces/cpu_rr.txt
+2026-11-27 19:35:25,655 | INFO    | CPU scheduling run: PRIORITY avg_wait=10.2
+2026-11-27 19:35:25,656 | INFO    | trace written: outputs/traces/cpu_priority.txt
+2026-11-27 19:35:25,656 | INFO    | CPU scheduling run: PRIORITY_P avg_wait=9.2
+2026-11-27 19:35:25,656 | INFO    | trace written: outputs/traces/cpu_priority_p.txt
+2026-11-27 19:35:25,657 | INFO    | CPU comparison run on loaded dataset
+2026-11-27 19:35:25,657 | INFO    | trace written: outputs/traces/cpu_comparison.txt
+2026-11-27 19:35:25,657 | INFO    | paging run: FIFO frames=5 faults=22
+2026-11-27 19:35:25,658 | INFO    | trace written: outputs/traces/paging_fifo.txt
+2026-11-27 19:35:25,658 | INFO    | paging run: LRU frames=5 faults=23
+2026-11-27 19:35:25,658 | INFO    | trace written: outputs/traces/paging_lru.txt
+2026-11-27 19:35:25,658 | INFO    | paging run: OPT frames=5 faults=16
+2026-11-27 19:35:25,659 | INFO    | trace written: outputs/traces/paging_opt.txt
+2026-11-27 19:35:25,659 | INFO    | paging run: CLOCK frames=5 faults=22
+2026-11-27 19:35:25,659 | INFO    | trace written: outputs/traces/paging_clock.txt
+2026-11-27 19:35:25,659 | INFO    | trace written: outputs/traces/allocation.txt
+2026-11-27 19:35:25,659 | INFO    | banker request P1 [1, 0, 1] -> GRANTED
+2026-11-27 19:35:25,660 | INFO    | banker request P4 [3, 2, 2] -> DENIED
+2026-11-27 19:35:25,660 | INFO    | banker request P0 [9, 0, 0] -> DENIED
+2026-11-27 19:35:25,660 | INFO    | deadlock detection -> {'deadlocked': True, 'processes': ['P1', 'P2', 'P3', 'P4']}
+2026-11-27 19:35:25,660 | INFO    | trace written: outputs/traces/deadlock.txt
+2026-11-27 19:35:25,660 | INFO    | disk comparison run
+2026-11-27 19:35:25,660 | INFO    | trace written: outputs/traces/disk.txt
+2026-11-27 19:35:25,661 | INFO    | integrated pipeline run
+2026-11-27 19:35:25,662 | INFO    | trace written: outputs/traces/pipeline.txt
+2026-11-27 19:35:25,692 | INFO    | CSV written: outputs/tables/cpu_avg_waiting.csv
+2026-11-27 19:35:25,964 | INFO    | chart written: outputs/charts/cpu_avg_waiting.png
+2026-11-27 19:35:25,965 | INFO    | CSV written: outputs/tables/cpu_avg_turnaround.csv
+2026-11-27 19:35:26,213 | INFO    | chart written: outputs/charts/cpu_avg_turnaround.png
+2026-11-27 19:35:26,214 | INFO    | CSV written: outputs/tables/cpu_avg_response.csv
+2026-11-27 19:35:26,456 | INFO    | chart written: outputs/charts/cpu_avg_response.png
+2026-11-27 19:35:26,457 | INFO    | CSV written: outputs/tables/cpu_context_switches.csv
+2026-11-27 19:35:26,457 | INFO    | CPU analysis complete (4 datasets x 6 algorithms)
+2026-11-27 19:35:26,458 | INFO    | CSV written: outputs/tables/paging_textbook.csv
+2026-11-27 19:35:26,587 | INFO    | chart written: outputs/charts/page_faults_textbook.png
+2026-11-27 19:35:26,588 | INFO    | CSV written: outputs/tables/paging_locality.csv
+2026-11-27 19:35:26,743 | INFO    | chart written: outputs/charts/page_faults_locality.png
+2026-11-27 19:35:26,744 | INFO    | CSV written: outputs/tables/paging_belady.csv
+2026-11-27 19:35:26,863 | INFO    | chart written: outputs/charts/page_faults_belady.png
+2026-11-27 19:35:26,863 | INFO    | paging analysis complete (3 strings x 4 algorithms x 6 frame counts)
+2026-11-27 19:35:26,864 | INFO    | CSV written: outputs/tables/disk_movement.csv
+2026-11-27 19:35:27,043 | INFO    | chart written: outputs/charts/disk_head_movement.png
+2026-11-27 19:35:27,152 | INFO    | chart written: outputs/charts/head_path_fcfs.png
+2026-11-27 19:35:27,250 | INFO    | chart written: outputs/charts/head_path_sstf.png
+2026-11-27 19:35:27,342 | INFO    | chart written: outputs/charts/head_path_scan.png
+2026-11-27 19:35:27,343 | INFO    | disk analysis complete (3 queues x 6 algorithms)
+2026-11-27 19:35:27,343 | INFO    | CSV written: outputs/tables/allocation.csv
+2026-11-27 19:35:27,343 | INFO    | allocation analysis complete
+2026-11-27 19:35:27,344 | INFO    | trace written: outputs/traces/analysis.txt
+2026-11-27 19:35:27,358 | INFO    | bash script ran: sysinfo.sh
+2026-11-27 19:35:27,359 | INFO    | trace written: outputs/traces/bash_sysinfo.txt
+2026-11-27 19:35:27,359 | INFO    | session ended normally (auto)
+2026-11-27 19:35:27,861 | ERROR   | auto run aborted: scenario is missing section 'quantum'
+2026-11-27 19:35:28,282 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:28,282 | INFO    | session started (auto)
+2026-11-27 19:35:28,282 | INFO    | CPU scheduling run: FCFS avg_wait=11.0
+2026-11-27 19:35:28,282 | INFO    | trace written: outputs/traces/cpu_fcfs.txt
+2026-11-27 19:35:28,283 | INFO    | CPU scheduling run: SJF avg_wait=7.8
+2026-11-27 19:35:28,283 | INFO    | trace written: outputs/traces/cpu_sjf.txt
+2026-11-27 19:35:28,283 | INFO    | CPU scheduling run: SRTF avg_wait=6.4
+2026-11-27 19:35:28,283 | INFO    | trace written: outputs/traces/cpu_srtf.txt
+2026-11-27 19:35:28,283 | INFO    | CPU scheduling run: RR avg_wait=14.2
+2026-11-27 19:35:28,284 | INFO    | trace written: outputs/traces/cpu_rr.txt
+2026-11-27 19:35:28,284 | INFO    | CPU scheduling run: PRIORITY avg_wait=10.2
+2026-11-27 19:35:28,284 | INFO    | trace written: outputs/traces/cpu_priority.txt
+2026-11-27 19:35:28,284 | INFO    | CPU scheduling run: PRIORITY_P avg_wait=9.2
+2026-11-27 19:35:28,284 | INFO    | trace written: outputs/traces/cpu_priority_p.txt
+2026-11-27 19:35:28,285 | INFO    | CPU comparison run on loaded dataset
+2026-11-27 19:35:28,285 | INFO    | trace written: outputs/traces/cpu_comparison.txt
+2026-11-27 19:35:28,285 | INFO    | paging run: FIFO frames=5 faults=22
+2026-11-27 19:35:28,285 | INFO    | trace written: outputs/traces/paging_fifo.txt
+2026-11-27 19:35:28,285 | INFO    | paging run: LRU frames=5 faults=23
+2026-11-27 19:35:28,286 | INFO    | trace written: outputs/traces/paging_lru.txt
+2026-11-27 19:35:28,286 | INFO    | paging run: OPT frames=5 faults=16
+2026-11-27 19:35:28,286 | INFO    | trace written: outputs/traces/paging_opt.txt
+2026-11-27 19:35:28,286 | INFO    | paging run: CLOCK frames=5 faults=22
+2026-11-27 19:35:28,286 | INFO    | trace written: outputs/traces/paging_clock.txt
+2026-11-27 19:35:28,287 | INFO    | trace written: outputs/traces/allocation.txt
+2026-11-27 19:35:28,287 | INFO    | banker request P1 [1, 0, 1] -> GRANTED
+2026-11-27 19:35:28,287 | INFO    | banker request P4 [3, 2, 2] -> DENIED
+2026-11-27 19:35:28,287 | INFO    | banker request P0 [9, 0, 0] -> DENIED
+2026-11-27 19:35:28,287 | INFO    | deadlock detection -> {'deadlocked': True, 'processes': ['P1', 'P2', 'P3', 'P4']}
+2026-11-27 19:35:28,287 | INFO    | trace written: outputs/traces/deadlock.txt
+2026-11-27 19:35:28,287 | INFO    | disk comparison run
+2026-11-27 19:35:28,287 | INFO    | trace written: outputs/traces/disk.txt
+2026-11-27 19:35:28,288 | INFO    | integrated pipeline run
+2026-11-27 19:35:28,288 | INFO    | trace written: outputs/traces/pipeline.txt
+2026-11-27 19:35:28,308 | INFO    | CSV written: outputs/tables/cpu_avg_waiting.csv
+2026-11-27 19:35:28,547 | INFO    | chart written: outputs/charts/cpu_avg_waiting.png
+2026-11-27 19:35:28,548 | INFO    | CSV written: outputs/tables/cpu_avg_turnaround.csv
+2026-11-27 19:35:28,745 | INFO    | chart written: outputs/charts/cpu_avg_turnaround.png
+2026-11-27 19:35:28,746 | INFO    | CSV written: outputs/tables/cpu_avg_response.csv
+2026-11-27 19:35:28,952 | INFO    | chart written: outputs/charts/cpu_avg_response.png
+2026-11-27 19:35:28,952 | INFO    | CSV written: outputs/tables/cpu_context_switches.csv
+2026-11-27 19:35:28,952 | INFO    | CPU analysis complete (4 datasets x 6 algorithms)
+2026-11-27 19:35:28,954 | INFO    | CSV written: outputs/tables/paging_textbook.csv
+2026-11-27 19:35:29,082 | INFO    | chart written: outputs/charts/page_faults_textbook.png
+2026-11-27 19:35:29,083 | INFO    | CSV written: outputs/tables/paging_locality.csv
+2026-11-27 19:35:29,215 | INFO    | chart written: outputs/charts/page_faults_locality.png
+2026-11-27 19:35:29,216 | INFO    | CSV written: outputs/tables/paging_belady.csv
+2026-11-27 19:35:29,331 | INFO    | chart written: outputs/charts/page_faults_belady.png
+2026-11-27 19:35:29,331 | INFO    | paging analysis complete (3 strings x 4 algorithms x 6 frame counts)
+2026-11-27 19:35:29,332 | INFO    | CSV written: outputs/tables/disk_movement.csv
+2026-11-27 19:35:29,509 | INFO    | chart written: outputs/charts/disk_head_movement.png
+2026-11-27 19:35:29,628 | INFO    | chart written: outputs/charts/head_path_fcfs.png
+2026-11-27 19:35:29,728 | INFO    | chart written: outputs/charts/head_path_sstf.png
+2026-11-27 19:35:29,816 | INFO    | chart written: outputs/charts/head_path_scan.png
+2026-11-27 19:35:29,816 | INFO    | disk analysis complete (3 queues x 6 algorithms)
+2026-11-27 19:35:29,817 | INFO    | CSV written: outputs/tables/allocation.csv
+2026-11-27 19:35:29,817 | INFO    | allocation analysis complete
+2026-11-27 19:35:29,817 | INFO    | trace written: outputs/traces/analysis.txt
+2026-11-27 19:35:29,828 | INFO    | bash script ran: sysinfo.sh
+2026-11-27 19:35:29,829 | INFO    | trace written: outputs/traces/bash_sysinfo.txt
+2026-11-27 19:35:29,829 | INFO    | session ended normally (auto)
+2026-11-27 19:35:30,287 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:30,287 | INFO    | session started (interactive)
+2026-11-27 19:35:30,287 | INFO    | manual entry: 1 processes
+2026-11-27 19:35:30,287 | INFO    | session ended normally
+2026-11-27 19:35:30,401 | INFO    | bash script ran: log_summary.sh /home/claude/osim/logs/activity.log
+2026-11-27 19:35:30,404 | ERROR   | bash script log_summary.sh failed: log file not found: /no/such/log
+2026-11-27 19:35:30,404 | ERROR   | bash script missing: nope.sh
+2026-11-27 19:35:30,418 | INFO    | bash script ran: sysinfo.sh
+2026-11-27 19:35:30,795 | ERROR   | auto run aborted: dataset is not valid JSON (Expecting property name enclosed in double quotes at line 1)
+2026-11-27 19:35:31,159 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:31,159 | INFO    | session started (interactive)
+2026-11-27 19:35:31,159 | WARNING | invalid reference string rejected: page number in reference string must be a whole number, got 'foo'
+2026-11-27 19:35:31,159 | INFO    | paging run: LRU frames=3 faults=3
+2026-11-27 19:35:31,159 | INFO    | session ended normally
+2026-11-27 19:35:31,649 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:31,649 | INFO    | session started (interactive)
+2026-11-27 19:35:31,649 | INFO    | session ended normally
+2026-11-27 19:35:32,125 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:32,125 | INFO    | session started (interactive)
+2026-11-27 19:35:32,125 | INFO    | session ended normally
+2026-11-27 19:35:32,581 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:32,581 | INFO    | session started (interactive)
+2026-11-27 19:35:32,582 | INFO    | CPU comparison run on loaded dataset
+2026-11-27 19:35:32,582 | INFO    | session ended normally
+2026-11-27 19:35:32,950 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:32,950 | INFO    | session started (interactive)
+2026-11-27 19:35:32,952 | WARNING | session ended: input closed
+2026-11-27 19:35:33,502 | ERROR   | auto run aborted: dataset file not found: /no/such/file.json
+2026-11-27 19:35:33,986 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:33,986 | INFO    | session started (interactive)
+2026-11-27 19:35:33,986 | INFO    | integrated pipeline run
+2026-11-27 19:35:33,986 | INFO    | session ended normally
+2026-11-27 19:35:34,596 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:34,596 | INFO    | session started (auto)
+2026-11-27 19:35:34,596 | INFO    | CPU scheduling run: FCFS avg_wait=11.0
+2026-11-27 19:35:34,597 | INFO    | trace written: outputs/traces/cpu_fcfs.txt
+2026-11-27 19:35:34,597 | INFO    | CPU scheduling run: SJF avg_wait=7.8
+2026-11-27 19:35:34,598 | INFO    | trace written: outputs/traces/cpu_sjf.txt
+2026-11-27 19:35:34,598 | INFO    | CPU scheduling run: SRTF avg_wait=6.4
+2026-11-27 19:35:34,599 | INFO    | trace written: outputs/traces/cpu_srtf.txt
+2026-11-27 19:35:34,599 | INFO    | CPU scheduling run: RR avg_wait=14.2
+2026-11-27 19:35:34,599 | INFO    | trace written: outputs/traces/cpu_rr.txt
+2026-11-27 19:35:34,599 | INFO    | CPU scheduling run: PRIORITY avg_wait=10.2
+2026-11-27 19:35:34,600 | INFO    | trace written: outputs/traces/cpu_priority.txt
+2026-11-27 19:35:34,600 | INFO    | CPU scheduling run: PRIORITY_P avg_wait=9.2
+2026-11-27 19:35:34,600 | INFO    | trace written: outputs/traces/cpu_priority_p.txt
+2026-11-27 19:35:34,601 | INFO    | CPU comparison run on loaded dataset
+2026-11-27 19:35:34,601 | INFO    | trace written: outputs/traces/cpu_comparison.txt
+2026-11-27 19:35:34,602 | INFO    | paging run: FIFO frames=5 faults=22
+2026-11-27 19:35:34,602 | INFO    | trace written: outputs/traces/paging_fifo.txt
+2026-11-27 19:35:34,602 | INFO    | paging run: LRU frames=5 faults=23
+2026-11-27 19:35:34,602 | INFO    | trace written: outputs/traces/paging_lru.txt
+2026-11-27 19:35:34,602 | INFO    | paging run: OPT frames=5 faults=16
+2026-11-27 19:35:34,603 | INFO    | trace written: outputs/traces/paging_opt.txt
+2026-11-27 19:35:34,603 | INFO    | paging run: CLOCK frames=5 faults=22
+2026-11-27 19:35:34,603 | INFO    | trace written: outputs/traces/paging_clock.txt
+2026-11-27 19:35:34,603 | INFO    | trace written: outputs/traces/allocation.txt
+2026-11-27 19:35:34,604 | INFO    | banker request P1 [1, 0, 1] -> GRANTED
+2026-11-27 19:35:34,604 | INFO    | banker request P4 [3, 2, 2] -> DENIED
+2026-11-27 19:35:34,604 | INFO    | banker request P0 [9, 0, 0] -> DENIED
+2026-11-27 19:35:34,604 | INFO    | deadlock detection -> {'deadlocked': True, 'processes': ['P1', 'P2', 'P3', 'P4']}
+2026-11-27 19:35:34,604 | INFO    | trace written: outputs/traces/deadlock.txt
+2026-11-27 19:35:34,604 | INFO    | disk comparison run
+2026-11-27 19:35:34,604 | INFO    | trace written: outputs/traces/disk.txt
+2026-11-27 19:35:34,605 | INFO    | integrated pipeline run
+2026-11-27 19:35:34,605 | INFO    | trace written: outputs/traces/pipeline.txt
+2026-11-27 19:35:34,636 | INFO    | CSV written: outputs/tables/cpu_avg_waiting.csv
+2026-11-27 19:35:34,887 | INFO    | chart written: outputs/charts/cpu_avg_waiting.png
+2026-11-27 19:35:34,888 | INFO    | CSV written: outputs/tables/cpu_avg_turnaround.csv
+2026-11-27 19:35:35,089 | INFO    | chart written: outputs/charts/cpu_avg_turnaround.png
+2026-11-27 19:35:35,090 | INFO    | CSV written: outputs/tables/cpu_avg_response.csv
+2026-11-27 19:35:35,315 | INFO    | chart written: outputs/charts/cpu_avg_response.png
+2026-11-27 19:35:35,316 | INFO    | CSV written: outputs/tables/cpu_context_switches.csv
+2026-11-27 19:35:35,316 | INFO    | CPU analysis complete (4 datasets x 6 algorithms)
+2026-11-27 19:35:35,317 | INFO    | CSV written: outputs/tables/paging_textbook.csv
+2026-11-27 19:35:35,435 | INFO    | chart written: outputs/charts/page_faults_textbook.png
+2026-11-27 19:35:35,436 | INFO    | CSV written: outputs/tables/paging_locality.csv
+2026-11-27 19:35:35,552 | INFO    | chart written: outputs/charts/page_faults_locality.png
+2026-11-27 19:35:35,552 | INFO    | CSV written: outputs/tables/paging_belady.csv
+2026-11-27 19:35:35,664 | INFO    | chart written: outputs/charts/page_faults_belady.png
+2026-11-27 19:35:35,664 | INFO    | paging analysis complete (3 strings x 4 algorithms x 6 frame counts)
+2026-11-27 19:35:35,664 | INFO    | CSV written: outputs/tables/disk_movement.csv
+2026-11-27 19:35:35,832 | INFO    | chart written: outputs/charts/disk_head_movement.png
+2026-11-27 19:35:35,916 | INFO    | chart written: outputs/charts/head_path_fcfs.png
+2026-11-27 19:35:36,020 | INFO    | chart written: outputs/charts/head_path_sstf.png
+2026-11-27 19:35:36,121 | INFO    | chart written: outputs/charts/head_path_scan.png
+2026-11-27 19:35:36,121 | INFO    | disk analysis complete (3 queues x 6 algorithms)
+2026-11-27 19:35:36,122 | INFO    | CSV written: outputs/tables/allocation.csv
+2026-11-27 19:35:36,122 | INFO    | allocation analysis complete
+2026-11-27 19:35:36,123 | INFO    | trace written: outputs/traces/analysis.txt
+2026-11-27 19:35:36,141 | INFO    | bash script ran: sysinfo.sh
+2026-11-27 19:35:36,142 | INFO    | trace written: outputs/traces/bash_sysinfo.txt
+2026-11-27 19:35:36,142 | INFO    | session ended normally (auto)
+2026-11-27 19:35:36,722 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:36,722 | INFO    | session started (interactive)
+2026-11-27 19:35:36,723 | INFO    | session ended normally
+2026-11-27 19:35:37,258 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:37,258 | INFO    | session started (interactive)
+2026-11-27 19:35:37,258 | INFO    | CPU scheduling run: RR avg_wait=14.2
+2026-11-27 19:35:37,258 | INFO    | session ended normally
+2026-11-27 19:35:37,838 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:37,838 | INFO    | session started (interactive)
+2026-11-27 19:35:37,839 | INFO    | CPU comparison run on loaded dataset
+2026-11-27 19:35:37,839 | INFO    | session ended normally
+2026-11-27 19:35:38,351 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:38,351 | INFO    | session started (interactive)
+2026-11-27 19:35:38,351 | INFO    | paging run: LRU frames=3 faults=12
+2026-11-27 19:35:38,352 | INFO    | session ended normally
+2026-11-27 19:35:38,843 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:38,844 | INFO    | session started (interactive)
+2026-11-27 19:35:38,844 | INFO    | session ended normally
+2026-11-27 19:35:39,320 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:39,320 | INFO    | session started (interactive)
+2026-11-27 19:35:39,321 | INFO    | banker request P1 [1, 0, 1] -> GRANTED
+2026-11-27 19:35:39,321 | INFO    | banker request P4 [3, 2, 2] -> DENIED
+2026-11-27 19:35:39,321 | INFO    | banker request P0 [9, 0, 0] -> DENIED
+2026-11-27 19:35:39,321 | INFO    | deadlock detection -> {'deadlocked': True, 'processes': ['P1', 'P2', 'P3', 'P4']}
+2026-11-27 19:35:39,321 | INFO    | session ended normally
+2026-11-27 19:35:39,769 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:39,769 | INFO    | session started (interactive)
+2026-11-27 19:35:39,769 | INFO    | disk comparison run
+2026-11-27 19:35:39,770 | INFO    | session ended normally
+2026-11-27 19:35:40,294 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:40,294 | INFO    | session started (interactive)
+2026-11-27 19:35:40,294 | INFO    | integrated pipeline run
+2026-11-27 19:35:40,295 | INFO    | session ended normally
+2026-11-27 19:35:40,769 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:40,769 | INFO    | session started (interactive)
+2026-11-27 19:35:40,770 | INFO    | CPU scheduling run: RR avg_wait=13.0
+2026-11-27 19:35:40,770 | WARNING | invalid reference string rejected: page number in reference string must be a whole number, got 'foo'
+2026-11-27 19:35:40,770 | WARNING | invalid reference string rejected: page numbers cannot be negative (-4)
+2026-11-27 19:35:40,770 | INFO    | paging run: LRU frames=3 faults=3
+2026-11-27 19:35:40,770 | INFO    | session ended normally
+2026-11-27 19:35:41,179 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:41,179 | INFO    | session started (interactive)
+2026-11-27 19:35:41,190 | INFO    | bash script ran: sysinfo.sh
+2026-11-27 19:35:41,190 | INFO    | session ended normally
+2026-11-27 19:35:41,700 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:41,701 | INFO    | session started (interactive)
+2026-11-27 19:35:41,716 | INFO    | bash script ran: log_summary.sh /home/claude/osim/logs/activity.log
+2026-11-27 19:35:41,717 | INFO    | session ended normally
+2026-11-27 19:35:42,542 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:42,542 | INFO    | session started (auto)
+2026-11-27 19:35:42,542 | INFO    | CPU scheduling run: FCFS avg_wait=11.0
+2026-11-27 19:35:42,542 | INFO    | trace written: outputs/traces/cpu_fcfs.txt
+2026-11-27 19:35:42,543 | INFO    | CPU scheduling run: SJF avg_wait=7.8
+2026-11-27 19:35:42,543 | INFO    | trace written: outputs/traces/cpu_sjf.txt
+2026-11-27 19:35:42,543 | INFO    | CPU scheduling run: SRTF avg_wait=6.4
+2026-11-27 19:35:42,543 | INFO    | trace written: outputs/traces/cpu_srtf.txt
+2026-11-27 19:35:42,543 | INFO    | CPU scheduling run: RR avg_wait=14.2
+2026-11-27 19:35:42,544 | INFO    | trace written: outputs/traces/cpu_rr.txt
+2026-11-27 19:35:42,544 | INFO    | CPU scheduling run: PRIORITY avg_wait=10.2
+2026-11-27 19:35:42,544 | INFO    | trace written: outputs/traces/cpu_priority.txt
+2026-11-27 19:35:42,544 | INFO    | CPU scheduling run: PRIORITY_P avg_wait=9.2
+2026-11-27 19:35:42,544 | INFO    | trace written: outputs/traces/cpu_priority_p.txt
+2026-11-27 19:35:42,545 | INFO    | CPU comparison run on loaded dataset
+2026-11-27 19:35:42,545 | INFO    | trace written: outputs/traces/cpu_comparison.txt
+2026-11-27 19:35:42,545 | INFO    | paging run: FIFO frames=5 faults=22
+2026-11-27 19:35:42,545 | INFO    | trace written: outputs/traces/paging_fifo.txt
+2026-11-27 19:35:42,545 | INFO    | paging run: LRU frames=5 faults=23
+2026-11-27 19:35:42,546 | INFO    | trace written: outputs/traces/paging_lru.txt
+2026-11-27 19:35:42,546 | INFO    | paging run: OPT frames=5 faults=16
+2026-11-27 19:35:42,546 | INFO    | trace written: outputs/traces/paging_opt.txt
+2026-11-27 19:35:42,546 | INFO    | paging run: CLOCK frames=5 faults=22
+2026-11-27 19:35:42,546 | INFO    | trace written: outputs/traces/paging_clock.txt
+2026-11-27 19:35:42,546 | INFO    | trace written: outputs/traces/allocation.txt
+2026-11-27 19:35:42,546 | INFO    | banker request P1 [1, 0, 1] -> GRANTED
+2026-11-27 19:35:42,546 | INFO    | banker request P4 [3, 2, 2] -> DENIED
+2026-11-27 19:35:42,546 | INFO    | banker request P0 [9, 0, 0] -> DENIED
+2026-11-27 19:35:42,546 | INFO    | deadlock detection -> {'deadlocked': True, 'processes': ['P1', 'P2', 'P3', 'P4']}
+2026-11-27 19:35:42,547 | INFO    | trace written: outputs/traces/deadlock.txt
+2026-11-27 19:35:42,547 | INFO    | disk comparison run
+2026-11-27 19:35:42,547 | INFO    | trace written: outputs/traces/disk.txt
+2026-11-27 19:35:42,547 | INFO    | integrated pipeline run
+2026-11-27 19:35:42,547 | INFO    | trace written: outputs/traces/pipeline.txt
+2026-11-27 19:35:42,568 | INFO    | CSV written: outputs/tables/cpu_avg_waiting.csv
+2026-11-27 19:35:42,812 | INFO    | chart written: outputs/charts/cpu_avg_waiting.png
+2026-11-27 19:35:42,813 | INFO    | CSV written: outputs/tables/cpu_avg_turnaround.csv
+2026-11-27 19:35:43,024 | INFO    | chart written: outputs/charts/cpu_avg_turnaround.png
+2026-11-27 19:35:43,025 | INFO    | CSV written: outputs/tables/cpu_avg_response.csv
+2026-11-27 19:35:43,250 | INFO    | chart written: outputs/charts/cpu_avg_response.png
+2026-11-27 19:35:43,251 | INFO    | CSV written: outputs/tables/cpu_context_switches.csv
+2026-11-27 19:35:43,251 | INFO    | CPU analysis complete (4 datasets x 6 algorithms)
+2026-11-27 19:35:43,252 | INFO    | CSV written: outputs/tables/paging_textbook.csv
+2026-11-27 19:35:43,372 | INFO    | chart written: outputs/charts/page_faults_textbook.png
+2026-11-27 19:35:43,373 | INFO    | CSV written: outputs/tables/paging_locality.csv
+2026-11-27 19:35:43,472 | INFO    | chart written: outputs/charts/page_faults_locality.png
+2026-11-27 19:35:43,473 | INFO    | CSV written: outputs/tables/paging_belady.csv
+2026-11-27 19:35:43,597 | INFO    | chart written: outputs/charts/page_faults_belady.png
+2026-11-27 19:35:43,597 | INFO    | paging analysis complete (3 strings x 4 algorithms x 6 frame counts)
+2026-11-27 19:35:43,597 | INFO    | CSV written: outputs/tables/disk_movement.csv
+2026-11-27 19:35:43,784 | INFO    | chart written: outputs/charts/disk_head_movement.png
+2026-11-27 19:35:43,903 | INFO    | chart written: outputs/charts/head_path_fcfs.png
+2026-11-27 19:35:43,986 | INFO    | chart written: outputs/charts/head_path_sstf.png
+2026-11-27 19:35:44,062 | INFO    | chart written: outputs/charts/head_path_scan.png
+2026-11-27 19:35:44,062 | INFO    | disk analysis complete (3 queues x 6 algorithms)
+2026-11-27 19:35:44,063 | INFO    | CSV written: outputs/tables/allocation.csv
+2026-11-27 19:35:44,063 | INFO    | allocation analysis complete
+2026-11-27 19:35:44,065 | INFO    | trace written: outputs/traces/analysis.txt
+2026-11-27 19:35:44,077 | INFO    | bash script ran: sysinfo.sh
+2026-11-27 19:35:44,077 | INFO    | trace written: outputs/traces/bash_sysinfo.txt
+2026-11-27 19:35:44,077 | INFO    | session ended normally (auto)
+2026-11-27 19:35:44,519 | ERROR   | auto run aborted: scenario is missing section 'quantum'
+2026-11-27 19:35:44,994 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:44,994 | INFO    | session started (auto)
+2026-11-27 19:35:44,994 | INFO    | CPU scheduling run: FCFS avg_wait=11.0
+2026-11-27 19:35:44,995 | INFO    | trace written: outputs/traces/cpu_fcfs.txt
+2026-11-27 19:35:44,995 | INFO    | CPU scheduling run: SJF avg_wait=7.8
+2026-11-27 19:35:44,996 | INFO    | trace written: outputs/traces/cpu_sjf.txt
+2026-11-27 19:35:44,996 | INFO    | CPU scheduling run: SRTF avg_wait=6.4
+2026-11-27 19:35:44,996 | INFO    | trace written: outputs/traces/cpu_srtf.txt
+2026-11-27 19:35:44,996 | INFO    | CPU scheduling run: RR avg_wait=14.2
+2026-11-27 19:35:44,996 | INFO    | trace written: outputs/traces/cpu_rr.txt
+2026-11-27 19:35:44,996 | INFO    | CPU scheduling run: PRIORITY avg_wait=10.2
+2026-11-27 19:35:44,997 | INFO    | trace written: outputs/traces/cpu_priority.txt
+2026-11-27 19:35:44,997 | INFO    | CPU scheduling run: PRIORITY_P avg_wait=9.2
+2026-11-27 19:35:44,997 | INFO    | trace written: outputs/traces/cpu_priority_p.txt
+2026-11-27 19:35:44,997 | INFO    | CPU comparison run on loaded dataset
+2026-11-27 19:35:44,998 | INFO    | trace written: outputs/traces/cpu_comparison.txt
+2026-11-27 19:35:44,998 | INFO    | paging run: FIFO frames=5 faults=22
+2026-11-27 19:35:44,998 | INFO    | trace written: outputs/traces/paging_fifo.txt
+2026-11-27 19:35:44,998 | INFO    | paging run: LRU frames=5 faults=23
+2026-11-27 19:35:44,999 | INFO    | trace written: outputs/traces/paging_lru.txt
+2026-11-27 19:35:44,999 | INFO    | paging run: OPT frames=5 faults=16
+2026-11-27 19:35:44,999 | INFO    | trace written: outputs/traces/paging_opt.txt
+2026-11-27 19:35:44,999 | INFO    | paging run: CLOCK frames=5 faults=22
+2026-11-27 19:35:44,999 | INFO    | trace written: outputs/traces/paging_clock.txt
+2026-11-27 19:35:44,999 | INFO    | trace written: outputs/traces/allocation.txt
+2026-11-27 19:35:45,000 | INFO    | banker request P1 [1, 0, 1] -> GRANTED
+2026-11-27 19:35:45,000 | INFO    | banker request P4 [3, 2, 2] -> DENIED
+2026-11-27 19:35:45,000 | INFO    | banker request P0 [9, 0, 0] -> DENIED
+2026-11-27 19:35:45,000 | INFO    | deadlock detection -> {'deadlocked': True, 'processes': ['P1', 'P2', 'P3', 'P4']}
+2026-11-27 19:35:45,000 | INFO    | trace written: outputs/traces/deadlock.txt
+2026-11-27 19:35:45,000 | INFO    | disk comparison run
+2026-11-27 19:35:45,000 | INFO    | trace written: outputs/traces/disk.txt
+2026-11-27 19:35:45,001 | INFO    | integrated pipeline run
+2026-11-27 19:35:45,001 | INFO    | trace written: outputs/traces/pipeline.txt
+2026-11-27 19:35:45,027 | INFO    | CSV written: outputs/tables/cpu_avg_waiting.csv
+2026-11-27 19:35:45,276 | INFO    | chart written: outputs/charts/cpu_avg_waiting.png
+2026-11-27 19:35:45,277 | INFO    | CSV written: outputs/tables/cpu_avg_turnaround.csv
+2026-11-27 19:35:45,484 | INFO    | chart written: outputs/charts/cpu_avg_turnaround.png
+2026-11-27 19:35:45,485 | INFO    | CSV written: outputs/tables/cpu_avg_response.csv
+2026-11-27 19:35:45,666 | INFO    | chart written: outputs/charts/cpu_avg_response.png
+2026-11-27 19:35:45,666 | INFO    | CSV written: outputs/tables/cpu_context_switches.csv
+2026-11-27 19:35:45,666 | INFO    | CPU analysis complete (4 datasets x 6 algorithms)
+2026-11-27 19:35:45,667 | INFO    | CSV written: outputs/tables/paging_textbook.csv
+2026-11-27 19:35:45,767 | INFO    | chart written: outputs/charts/page_faults_textbook.png
+2026-11-27 19:35:45,767 | INFO    | CSV written: outputs/tables/paging_locality.csv
+2026-11-27 19:35:45,926 | INFO    | chart written: outputs/charts/page_faults_locality.png
+2026-11-27 19:35:45,927 | INFO    | CSV written: outputs/tables/paging_belady.csv
+2026-11-27 19:35:46,047 | INFO    | chart written: outputs/charts/page_faults_belady.png
+2026-11-27 19:35:46,047 | INFO    | paging analysis complete (3 strings x 4 algorithms x 6 frame counts)
+2026-11-27 19:35:46,048 | INFO    | CSV written: outputs/tables/disk_movement.csv
+2026-11-27 19:35:46,234 | INFO    | chart written: outputs/charts/disk_head_movement.png
+2026-11-27 19:35:46,341 | INFO    | chart written: outputs/charts/head_path_fcfs.png
+2026-11-27 19:35:46,457 | INFO    | chart written: outputs/charts/head_path_sstf.png
+2026-11-27 19:35:46,565 | INFO    | chart written: outputs/charts/head_path_scan.png
+2026-11-27 19:35:46,565 | INFO    | disk analysis complete (3 queues x 6 algorithms)
+2026-11-27 19:35:46,566 | INFO    | CSV written: outputs/tables/allocation.csv
+2026-11-27 19:35:46,566 | INFO    | allocation analysis complete
+2026-11-27 19:35:46,566 | INFO    | trace written: outputs/traces/analysis.txt
+2026-11-27 19:35:46,582 | INFO    | bash script ran: sysinfo.sh
+2026-11-27 19:35:46,583 | INFO    | trace written: outputs/traces/bash_sysinfo.txt
+2026-11-27 19:35:46,583 | INFO    | session ended normally (auto)
+2026-11-27 19:35:47,115 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:47,116 | INFO    | session started (interactive)
+2026-11-27 19:35:47,116 | INFO    | manual entry: 1 processes
+2026-11-27 19:35:47,116 | INFO    | session ended normally
+2026-11-27 19:35:47,214 | INFO    | bash script ran: log_summary.sh /home/claude/osim/logs/activity.log
+2026-11-27 19:35:47,217 | ERROR   | bash script log_summary.sh failed: log file not found: /no/such/log
+2026-11-27 19:35:47,218 | ERROR   | bash script missing: nope.sh
+2026-11-27 19:35:47,233 | INFO    | bash script ran: sysinfo.sh
+2026-11-27 19:35:47,631 | ERROR   | auto run aborted: dataset is not valid JSON (Expecting property name enclosed in double quotes at line 1)
+2026-11-27 19:35:48,082 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:48,082 | INFO    | session started (interactive)
+2026-11-27 19:35:48,082 | WARNING | invalid reference string rejected: page number in reference string must be a whole number, got 'foo'
+2026-11-27 19:35:48,082 | INFO    | paging run: LRU frames=3 faults=3
+2026-11-27 19:35:48,082 | INFO    | session ended normally
+2026-11-27 19:35:48,500 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:48,500 | INFO    | session started (interactive)
+2026-11-27 19:35:48,500 | INFO    | session ended normally
+2026-11-27 19:35:48,877 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:48,877 | INFO    | session started (interactive)
+2026-11-27 19:35:48,877 | INFO    | session ended normally
+2026-11-27 19:35:49,304 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:49,304 | INFO    | session started (interactive)
+2026-11-27 19:35:49,305 | INFO    | CPU comparison run on loaded dataset
+2026-11-27 19:35:49,305 | INFO    | session ended normally
+2026-11-27 19:35:49,739 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:49,739 | INFO    | session started (interactive)
+2026-11-27 19:35:49,739 | WARNING | session ended: input closed
+2026-11-27 19:35:50,206 | ERROR   | auto run aborted: dataset file not found: /no/such/file.json
+2026-11-27 19:35:50,667 | INFO    | dataset loaded: data/sample_input.json
+2026-11-27 19:35:50,668 | INFO    | session started (interactive)
+2026-11-27 19:35:50,668 | INFO    | integrated pipeline run
+2026-11-27 19:35:50,668 | INFO    | session ended normally

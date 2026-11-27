@@ -1,0 +1,32 @@
+=== Partition allocation: first-fit ===
++---------+------+------------+--------+
+| Process | Size | Partition  | Wasted |
++---------+------+------------+--------+
+| P1      | 212  | 2          | 288    |
+| P2      | 417  | 5          | 183    |
+| P3      | 112  | 3          | 88     |
+| P4      | 426  | NOT PLACED | -      |
++---------+------+------------+--------+
+Internal fragmentation: 559   Utilisation: 43.6%   Unplaced: ['P4']
+
+=== Partition allocation: best-fit ===
++---------+------+-----------+--------+
+| Process | Size | Partition | Wasted |
++---------+------+-----------+--------+
+| P1      | 212  | 4         | 88     |
+| P2      | 417  | 2         | 83     |
+| P3      | 112  | 3         | 88     |
+| P4      | 426  | 5         | 174    |
++---------+------+-----------+--------+
+Internal fragmentation: 433   Utilisation: 68.6%   Unplaced: none
+
+=== Partition allocation: worst-fit ===
++---------+------+------------+--------+
+| Process | Size | Partition  | Wasted |
++---------+------+------------+--------+
+| P1      | 212  | 5          | 388    |
+| P2      | 417  | 2          | 83     |
+| P3      | 112  | 4          | 188    |
+| P4      | 426  | NOT PLACED | -      |
++---------+------+------------+--------+
+Internal fragmentation: 659   Utilisation: 43.6%   Unplaced: ['P4']

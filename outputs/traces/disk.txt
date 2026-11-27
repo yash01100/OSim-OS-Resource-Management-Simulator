@@ -1,0 +1,41 @@
+=== Disk scheduling: FCFS (head 50, 200 cylinders) ===
+Head path     : 50 -> 176 -> 79 -> 34 -> 60 -> 92 -> 11 -> 41 -> 114
+Service order : 176, 79, 34, 60, 92, 11, 41, 114
+Total movement: 510 cylinders (avg seek 63.75)
+
+=== Disk scheduling: SSTF (head 50, 200 cylinders) ===
+Head path     : 50 -> 41 -> 34 -> 11 -> 60 -> 79 -> 92 -> 114 -> 176
+Service order : 41, 34, 11, 60, 79, 92, 114, 176
+Total movement: 204 cylinders (avg seek 25.5)
+
+=== Disk scheduling: SCAN (head 50, 200 cylinders) ===
+Head path     : 50 -> 60 -> 79 -> 92 -> 114 -> 176 -> 199 -> 41 -> 34 -> 11
+Service order : 60, 79, 92, 114, 176, 41, 34, 11
+Total movement: 337 cylinders (avg seek 42.12)
+
+=== Disk scheduling: C-SCAN (head 50, 200 cylinders) ===
+Head path     : 50 -> 60 -> 79 -> 92 -> 114 -> 176 -> 199 -> 0 -> 11 -> 34 -> 41
+Service order : 60, 79, 92, 114, 176, 11, 34, 41
+Total movement: 389 cylinders (avg seek 48.62)
+
+=== Disk scheduling: LOOK (head 50, 200 cylinders) ===
+Head path     : 50 -> 60 -> 79 -> 92 -> 114 -> 176 -> 41 -> 34 -> 11
+Service order : 60, 79, 92, 114, 176, 41, 34, 11
+Total movement: 291 cylinders (avg seek 36.38)
+
+=== Disk scheduling: C-LOOK (head 50, 200 cylinders) ===
+Head path     : 50 -> 60 -> 79 -> 92 -> 114 -> 176 -> 11 -> 34 -> 41
+Service order : 60, 79, 92, 114, 176, 11, 34, 41
+Total movement: 321 cylinders (avg seek 40.12)
+
+Disk comparison (best first)
++-----------+----------------+----------+
+| Algorithm | Total movement | Avg seek |
++-----------+----------------+----------+
+| SSTF      | 204            | 25.5     |
+| LOOK      | 291            | 36.38    |
+| C-LOOK    | 321            | 40.12    |
+| SCAN      | 337            | 42.12    |
+| C-SCAN    | 389            | 48.62    |
+| FCFS      | 510            | 63.75    |
++-----------+----------------+----------+

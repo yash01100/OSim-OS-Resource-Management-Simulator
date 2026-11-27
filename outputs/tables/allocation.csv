@@ -1,0 +1,7 @@
+set,strategy,placed,internal_frag,utilisation
+textbook,first-fit,3,559,43.6%
+textbook,best-fit,4,433,68.6%
+textbook,worst-fit,3,659,43.6%
+tight,first-fit,4,30,96.8%
+tight,best-fit,4,30,96.8%
+tight,worst-fit,3,300,55.8%

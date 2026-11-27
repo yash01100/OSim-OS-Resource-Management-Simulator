@@ -1,0 +1,5 @@
+dataset,FCFS,SJF,SRTF,RR,PRIORITY,PRIORITY_P
+A: mixed,5.2,4.6,3.8,5.0,5.8,5.4
+B: convoy,17.4,16.0,3.4,6.6,17.4,10.8
+C: all at t=0,10.25,7.0,7.0,13.25,9.75,9.75
+D: 30 random (mean),17.74,13.08,12.17,23.7,18.01,18.38

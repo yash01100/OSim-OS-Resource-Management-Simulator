@@ -1,0 +1,15 @@
+=== Banker's safety algorithm ===
++-----+-----------+-------------+------------+
+| Run | Need      | Work before | Work after |
++-----+-----------+-------------+------------+
+| P0  | [3, 2, 2] | [3, 2, 2]   | [4, 3, 2]  |
+| P1  | [1, 2, 1] | [4, 3, 2]   | [6, 3, 3]  |
+| P2  | [4, 1, 2] | [6, 3, 3]   | [7, 5, 4]  |
+| P3  | [2, 1, 1] | [7, 5, 4]   | [7, 6, 5]  |
+| P4  | [3, 3, 3] | [7, 6, 5]   | [8, 6, 5]  |
++-----+-----------+-------------+------------+
+SAFE state. Safe sequence: P0 -> P1 -> P2 -> P3 -> P4
+Request P1 [1, 0, 1]: GRANTED - state stays safe
+Request P4 [3, 2, 2]: DENIED - granting would leave the system in an UNSAFE state
+Request P0 [9, 0, 0]: DENIED - request exceeds the process's maximum claim
+Deadlock detection: DEADLOCK among P1, P2, P3, P4
